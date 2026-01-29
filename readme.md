@@ -2,6 +2,8 @@
 
 Simple Stupid Text Editor (SSTE) is a small, classic Windows Notepad–style text editor written in pure Python using tkinter.
 
+![Screenshot](./screenshot.jpg)
+
 The goal of this project is not to reinvent text editing, but to behave exactly like the classic Windows Notepad: simple, predictable, boring, and correct.
 
 No plugins.  
@@ -60,3 +62,4 @@ This project is released under the MIT License.
 Do whatever you want with it.
 
 Inspired by the original Windows Notepad — one of the simplest and most honest programs ever shipped.
+
